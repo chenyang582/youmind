@@ -1,0 +1,55 @@
+name: Download All Images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/download_all.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Clone prompt library
+        run: |
+          git clone --depth 1 https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill.git skill
+
+      - name: Download all sample images
+        run: python scripts/download_all.py skill/references images
+
+      - name: Pack into 1.9GB volumes
+        run: |
+          du -sh images
+          cd images && zip -r -q -s 1900m ../youmind-images.zip . && cd ..
+          ls -lh youmind-images.z*
+
+      - name: Upload volumes to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: images-${{ github.run_number }}
+          name: YouMind sample images ${{ github.run_number }}
+          body: |
+            全量样张（${{ github.run_number }} 次构建）
+            - manifest.json 在仓库根目录
+          files: |
+            youmind-images.z*
+            manifest.json
+
+      - name: Commit manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git commit -m "chore: manifest for run ${{ github.run_number }} [skip ci]" || echo "no changes"
+          git push
