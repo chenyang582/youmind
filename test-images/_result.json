@@ -1,0 +1,163 @@
+{
+  "total": 17,
+  "success": 17,
+  "failed": 0,
+  "total_bytes": 9886711,
+  "avg_seconds": 0.1,
+  "runner": "GitHub Actions 1000000000",
+  "results": [
+    {
+      "category": "app-web-design",
+      "url": "https://cms-assets.youmind.com/media/1788764291727_9tmu5d_HRTpOG5WUAAP29B.jpg",
+      "file": "82c0b21ac7.jpg",
+      "status": 200,
+      "bytes": 113118,
+      "type": "image/jpeg",
+      "seconds": 0.21
+    },
+    {
+      "category": "app-web-design",
+      "url": "https://cms-assets.youmind.com/media/1788764291777_d7yul0_HRhngZ6bUAA3TJD.jpg",
+      "file": "0adde0f106.jpg",
+      "status": 200,
+      "bytes": 64735,
+      "type": "image/jpeg",
+      "seconds": 0.16
+    },
+    {
+      "category": "app-web-design",
+      "url": "https://cms-assets.youmind.com/media/1788764293775_1uzw7b_HRd-SxAawAE07jJ.jpg",
+      "file": "3f29d5c691.jpg",
+      "status": 200,
+      "bytes": 39972,
+      "type": "image/jpeg",
+      "seconds": 0.14
+    },
+    {
+      "category": "comic-storyboard",
+      "url": "https://cms-assets.youmind.com/media/1794550851615_w1tinv_HW1ZQHBXsAA1CUS.jpg",
+      "file": "ba9006c657.jpg",
+      "status": 200,
+      "bytes": 345368,
+      "type": "image/jpeg",
+      "seconds": 0.06
+    },
+    {
+      "category": "comic-storyboard",
+      "url": "https://cms-assets.youmind.com/media/1794032633474_wyp1xz_HWdh6ICWYAAdIzG.jpg",
+      "file": "6e3203dc60.jpg",
+      "status": 200,
+      "bytes": 203532,
+      "type": "image/jpeg",
+      "seconds": 0.15
+    },
+    {
+      "category": "comic-storyboard",
+      "url": "https://cms-assets.youmind.com/media/1791527771086_0hbhb9_HUHfP2eXUAEWiEk.png",
+      "file": "665bbd3930.png",
+      "status": 200,
+      "bytes": 84951,
+      "type": "image/png",
+      "seconds": 0.06
+    },
+    {
+      "category": "ecommerce-main-image",
+      "url": "https://cms-assets.youmind.com/media/1794637199445_tibafg_HXCEBrHboAATxm4.jpg",
+      "file": "560dec2943.jpg",
+      "status": 200,
+      "bytes": 145090,
+      "type": "image/jpeg",
+      "seconds": 0.07
+    },
+    {
+      "category": "ecommerce-main-image",
+      "url": "https://cms-assets.youmind.com/media/1794207468914_s6iqvy_HWmJh2nbcAA9lZC.jpg",
+      "file": "fc73a225ec.jpg",
+      "status": 200,
+      "bytes": 98529,
+      "type": "image/jpeg",
+      "seconds": 0.08
+    },
+    {
+      "category": "ecommerce-main-image",
+      "url": "https://cms-assets.youmind.com/media/1793859751424_79mng7_HWSrYGwXUAAKqyT.jpg",
+      "file": "878d9947bf.jpg",
+      "status": 200,
+      "bytes": 120783,
+      "type": "image/jpeg",
+      "seconds": 0.07
+    },
+    {
+      "category": "game-asset",
+      "url": "https://cms-assets.youmind.com/media/1795846751294_d8z4er_HYIsaFAXUAAEBLb.jpg",
+      "file": "9b369b2569.jpg",
+      "status": 200,
+      "bytes": 159470,
+      "type": "image/jpeg",
+      "seconds": 0.05
+    },
+    {
+      "category": "infographic-edu-visual",
+      "url": "https://cms-assets.youmind.com/media/1768962051381_l9uih4_537980579-6f29d32a-c786-40c4-bd5a-79c640737496.png",
+      "file": "ed6a973ab5.png",
+      "status": 200,
+      "bytes": 7779837,
+      "type": "image/png",
+      "seconds": 0.13
+    },
+    {
+      "category": "infographic-edu-visual",
+      "url": "https://cms-assets.youmind.com/media/1763885651870_4szbai_G6VZiROagAAqsIh.jpg",
+      "file": "8c09fd6921.jpg",
+      "status": 200,
+      "bytes": 119506,
+      "type": "image/jpeg",
+      "seconds": 0.05
+    },
+    {
+      "category": "others",
+      "url": "https://cms-assets.youmind.com/media/1763886933714_5zqn1e_G6QBjQHbgAE3Yt_.jpg",
+      "file": "d4aeb15f69.jpg",
+      "status": 200,
+      "bytes": 58231,
+      "type": "image/jpeg",
+      "seconds": 0.07
+    },
+    {
+      "category": "others",
+      "url": "https://cms-assets.youmind.com/media/1794896601966_r4l1vp_HXS5qqtXIAAtuzs.jpg",
+      "file": "04361b4177.jpg",
+      "status": 200,
+      "bytes": 113995,
+      "type": "image/jpeg",
+      "seconds": 0.12
+    },
+    {
+      "category": "poster-flyer",
+      "url": "https://cms-assets.youmind.com/media/1767455034932_ivuvu0_G9V-MszakAEAIBw.jpg",
+      "file": "2ed35ddc84.jpg",
+      "status": 200,
+      "bytes": 199831,
+      "type": "image/jpeg",
+      "seconds": 0.05
+    },
+    {
+      "category": "profile-avatar",
+      "url": "https://cms-assets.youmind.com/media/1763889946850_689z0h_G23i3sJW0AASGUw.jpg",
+      "file": "540f191297.jpg",
+      "status": 200,
+      "bytes": 137221,
+      "type": "image/jpeg",
+      "seconds": 0.06
+    },
+    {
+      "category": "youtube-thumbnail",
+      "url": "https://cms-assets.youmind.com/media/1794032634828_tx3jz7_HWZ0Hs3bEAA8Wuo.jpg",
+      "file": "a9f4b8a4e1.jpg",
+      "status": 200,
+      "bytes": 102542,
+      "type": "image/jpeg",
+      "seconds": 0.13
+    }
+  ]
+}
