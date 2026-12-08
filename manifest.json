@@ -119912,19 +119912,6 @@
   "status": 200
  },
  {
-  "id": 356,
-  "category": "profile-avatar",
-  "url": "https://cms-assets.youmind.com/media/1763886126831_jlruy9_G6QdBoYXcAASkfI.jpg",
-  "title": "Lego-style self portrait",
-  "description": "A simple prompt to turn the user into a Lego-style character, useful for playful avatar or profile images.",
-  "content": "Turn me into a {argument name=\"subject_en\" default=\"Lego\"} character.",
-  "need_reference": false,
-  "file": "profile-avatar/b35b21a259481777.jpg",
-  "bytes": 182113,
-  "type": "image/jpeg",
-  "status": 200
- },
- {
   "id": 361,
   "category": "profile-avatar",
   "url": "https://cms-assets.youmind.com/media/1763886112858_mxhalv_G6NkgEjWkAAoPxO.jpg",
