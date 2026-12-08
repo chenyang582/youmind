@@ -112,10 +112,10 @@ def main():
         "estimated_actions_minutes": 3 if added else 2,
         "categories": sorted({x["category"] for x in added}),
     }
-    json.dump(plan, open("plan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print(json.dumps(plan, ensure_ascii=False, indent=2), flush=True)
-
     if args.mode == "plan":
+        # 预检不携带明细，保持 plan.json 很小
+        json.dump(plan, open("plan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        print(json.dumps(plan, ensure_ascii=False, indent=2), flush=True)
         print("plan 模式：不下载图片，结束", flush=True)
         return
 
@@ -177,7 +177,10 @@ def main():
         print(f"增量包 {size/1024/1024:.1f}MB", flush=True)
     plan["downloaded"] = done["ok"]
     plan["downloaded_bytes"] = done["bytes"]
+    # 成功项明细（本地入库用，通常很小）
+    plan["added_items"] = [r for r in records if r["status"] == 200]
     json.dump(plan, open("plan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(f"plan.json 写入 {len(plan['added_items'])} 条明细", flush=True)
 
 
 if __name__ == "__main__":
