@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 02:51:25",
+  "generated_at": "2026-12-08 02:52:07",
   "total": 15324,
   "baseline_total": 15323,
   "added": 1,
@@ -11,5 +11,8 @@
   "estimated_actions_minutes": 3,
   "categories": [
     "profile-avatar"
-  ]
+  ],
+  "downloaded": 0,
+  "downloaded_bytes": 0,
+  "added_items": []
 }
