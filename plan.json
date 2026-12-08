@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-08 02:48:41",
+  "generated_at": "2026-12-08 02:51:25",
   "total": 15324,
-  "baseline_total": 15322,
-  "added": 2,
+  "baseline_total": 15323,
+  "added": 1,
   "removed": 0,
   "changed": 0,
-  "added_bytes_estimate": 329064,
-  "avg_bytes": 164532,
+  "added_bytes_estimate": 164542,
+  "avg_bytes": 164542,
   "estimated_local_minutes": 2,
   "estimated_actions_minutes": 3,
   "categories": [
     "profile-avatar"
-  ],
-  "downloaded": 1,
-  "downloaded_bytes": 321930
+  ]
 }
