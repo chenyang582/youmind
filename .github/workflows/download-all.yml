@@ -1,19 +1,21 @@
-name: Download All Images
+name: YouMind Images (plan / apply)
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/download_all.py"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "plan = 只出计划；apply = 下载增量并打包"
+        type: choice
+        options: [plan, apply]
+        default: plan
 
 permissions:
   contents: write
 
 jobs:
-  download:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -25,31 +27,27 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill.git skill
 
-      - name: Download all sample images
-        run: python scripts/download_all.py skill/references images
+      - name: Plan or apply
+        run: python scripts/update_images.py --refs skill/references --mode "${{ inputs.mode }}"
 
-      - name: Pack into 1.9GB volumes
-        run: |
-          du -sh images
-          cd images && zip -r -q -s 1900m ../youmind-images.zip . && cd ..
-          ls -lh youmind-images.z*
-
-      - name: Upload volumes to Release
+      - name: Upload release (apply only)
+        if: ${{ inputs.mode == 'apply' }}
         uses: softprops/action-gh-release@v2
         with:
           tag_name: images-${{ github.run_number }}
-          name: YouMind sample images ${{ github.run_number }}
+          name: YouMind images ${{ github.run_number }}
           body: |
-            全量样张（${{ github.run_number }} 次构建）
-            - manifest.json 在仓库根目录
+            模式：apply
+            本次为增量素材包（只含新增图片）
           files: |
-            youmind-images.z*
+            delta-images.zip
             manifest.json
+            plan.json
 
-      - name: Commit manifest
+      - name: Commit manifest and plan
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json
-          git commit -m "chore: manifest for run ${{ github.run_number }} [skip ci]" || echo "no changes"
+          git add manifest.json plan.json
+          git commit -m "chore: ${{ inputs.mode }} manifest [skip ci]" || echo "no changes"
           git push
