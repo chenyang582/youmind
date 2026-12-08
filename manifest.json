@@ -121693,20 +121693,6 @@
   "status": 200
  },
  {
-  "id": 1276,
-  "category": "profile-avatar",
-  "url": "https://pbs.twimg.com/media/G7nreTgawAAFo6z.jpg",
-  "title": "Chiaroscuro Selfie Portrait Prompt",
-  "description": "A detailed prompt for generating a close-up horizontal self-portrait of a woman on a bed, using a low-angle shot from below. It emphasizes dramatic chiaroscuro lighting created by strong natural side light from a window, highlighting facial contours and requiring the exact face from an uploaded image.",
-  "content": "Close-up horizontal self-portrait of a beautiful young woman (use uploaded face exactly), low-angle shot from below. She’s taking a selfie on a bed, head resting on left hand, soft natural smile. Long wavy light-brown shiny hair partly covers her face and lips, revealing one eye through strands. Wearing black t-shirt and heart-charm bracelet. Strong natural side light from left window creates dramatic chiaroscuro on fair skin, highlighting cheekbones, nose, and collarbone.",
-  "need_reference": true,
-  "file": null,
-  "bytes": 0,
-  "type": "",
-  "status": 0,
-  "error": "HTTP 404"
- },
- {
   "id": 1278,
   "category": "profile-avatar",
   "url": "https://cms-assets.youmind.com/media/1765438613368_tfnxbu_G7pU42AbgAAEorH.jpg",
