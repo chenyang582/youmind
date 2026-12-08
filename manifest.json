@@ -199184,5 +199184,18 @@
   "bytes": 359626,
   "type": "image/png",
   "status": 200
+ },
+ {
+  "id": 310,
+  "category": "profile-avatar",
+  "url": "https://cms-assets.youmind.com/media/1763886294661_eae4nn_G6P7y1rbgAAvypz.jpg",
+  "title": "Kimetsu no Yaiba-style anime transformation with brush calligraphy",
+  "description": "A comprehensive English prompt that transforms an uploaded image into a dramatic Japanese anime illustration with bold brush calligraphy, fire effects, and a traditional patterned background, preserving the original subject.",
+  "content": "Transform the user-uploaded image (photo or illustration) into a dramatic Japanese-inspired anime artwork. Always extract and use only the subject (the person) from the source image, and completely ignore or remove the original background. If the source is an illustration, repaint it in a refined anime style with beautiful Japanese-inspired three-dimensional shading, adding depth, gradients, and luminous highlights for a polished finish. If the source is a photo, reinterpret it as a realistic anime illustration, preserving natural skin, hair, and material textures, but applying painterly anime shading with strong depth. In all cases, redraw the subject in a powerful, dynamic, and energetic pose with a vivid and lively expression.\n\nForeground calligraphy: Add large Japanese brush-style calligraphy at the very front, layered above both the character and the background. Use exactly the Japanese characters provided by the user (kanji, katakana, or hiragana). Render the characters faithfully, without altering, breaking, or stylizing them incorrectly. Do not translate or replace them. The calligraphy should be bold black ink with a glowing, blurred white outline, surrounded by sumi ink splashes and scattered brush marks to convey motion and impact. The text content will be “{argument name=\"foreground_text1_en\" default=\"Flame Hashira\"}” and “{argument name=\"foreground_text2_en\" default=\"Kyojuro Rengoku\"}”.\n\nAttribute effect: Add the specified attribute effect ({argument name=\"attribute_en\" default=\"fire\"}) flowing dynamically with the character’s movement, drawn in a modern Ukiyo-e-inspired anime style with dramatic shapes, glowing highlights, particles, and energy trails.\n\nBackground: Do not include the original photo background under any circumstances. Instead, fill the entire background with stylized Japanese patterns (Seigaiha waves, Asanoha hemp leaf, Kikkō tortoise shell, stylized clouds, etc.) combined with glowing elemental effects. Use deep navy, gold, and contrasting tones to create a luxurious Japanese atmosphere. Keep the background dark and patterned so the character, calligraphy, and attribute effects remain the primary focus.\n\nOverall: Always preserve the subject’s essential traits (hairstyle, outfit, facial features, body type) while enhancing impact, movement, and Japanese aesthetics through dynamic shading, expressive brush calligraphy, dramatic attribute effects, and traditional motifs.",
+  "need_reference": true,
+  "file": "profile-avatar/5607eb6728314fe6.jpg",
+  "bytes": 321930,
+  "type": "image/jpeg",
+  "status": 200
  }
 ]
