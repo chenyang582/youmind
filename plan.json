@@ -1,32 +1,15 @@
 {
-  "generated_at": "2026-12-08 02:54:09",
+  "generated_at": "2026-12-09 12:48:26",
   "total": 15324,
-  "baseline_total": 15322,
-  "added": 2,
+  "baseline_total": 15324,
+  "added": 1,
   "removed": 0,
   "changed": 0,
-  "added_bytes_estimate": 329083,
-  "avg_bytes": 164541,
+  "added_bytes_estimate": 164543,
+  "avg_bytes": 164543,
   "estimated_local_minutes": 2,
   "estimated_actions_minutes": 3,
   "categories": [
     "profile-avatar"
-  ],
-  "downloaded": 1,
-  "downloaded_bytes": 182113,
-  "added_items": [
-    {
-      "id": 356,
-      "category": "profile-avatar",
-      "url": "https://cms-assets.youmind.com/media/1763886126831_jlruy9_G6QdBoYXcAASkfI.jpg",
-      "title": "Lego-style self portrait",
-      "description": "A simple prompt to turn the user into a Lego-style character, useful for playful avatar or profile images.",
-      "content": "Turn me into a {argument name=\"subject_en\" default=\"Lego\"} character.",
-      "need_reference": false,
-      "file": "profile-avatar/b35b21a259481777.jpg",
-      "bytes": 182113,
-      "type": "image/jpeg",
-      "status": 200
-    }
   ]
 }
