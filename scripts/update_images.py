@@ -85,7 +85,8 @@ def main():
         except Exception:
             old = []
     old_ok = [x for x in old if x.get("status") == 200 and x.get("url")]
-    old_urls = {x["url"] for x in old_ok}
+    # 对比基线用“所有出现过的 URL”（含历史失败项），否则失效图会每次都被当成新增
+    old_urls = {x["url"] for x in old if x.get("url")}
     old_by_url = {x["url"]: x for x in old_ok}
     avg = (sum(x.get("bytes", 0) for x in old_ok) / max(len(old_ok), 1)) or 150_000
 
@@ -160,7 +161,8 @@ def main():
                           f"| {done['bytes']/1024/1024:.1f}MB | {time.time()-started:.0f}s", flush=True)
 
     # 合并完整清单：旧记录 + 新增成功记录
-    merged = [x for x in old_ok] + [r for r in records if r["status"] == 200]
+    merged = [x for x in old_ok] + [r for r in records if r["status"] == 200] \
+             + [r for r in records if r["status"] != 200]
     for x in merged:
         if x["url"] not in new_urls:
             x["removed"] = True
